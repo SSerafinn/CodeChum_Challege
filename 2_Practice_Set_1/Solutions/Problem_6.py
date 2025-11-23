@@ -1,0 +1,10 @@
+print("=== Problem 6: Bitwise Operations Explorer ===")
+a = int(input("Enter a: "))
+b = int(input("Enter b: "))
+
+print(f"AND: {a & b}")
+print(f"OR: {a | b}")
+print(f"XOR: {a ^ b}")
+print(f"NOT a: {~a}")
+print(f"Left Shift a: {a << 1}")
+print(f"Right Shift b: {b >> 1}")
